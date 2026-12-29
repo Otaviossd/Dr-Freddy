@@ -2,708 +2,404 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dr. Freddy Velazquez — Cirujano Pediátrico | Ciudad del Este</title>
 <meta name="description" content="Dr. Freddy Velazquez, cirujano pediátrico en Ciudad del Este. Cirugía mínimamente invasiva en recién nacidos, bebés y niños. CirurKids, Sanatorio LeBlanc.">
-<meta name="theme-color" content="#F3F6FB">
+<meta name="theme-color" content="#F4F9FE">
 <meta property="og:title" content="Dr. Freddy Velazquez — Cirujano Pediátrico">
 <meta property="og:description" content="Cirugía pediátrica mínimamente invasiva en Ciudad del Este.">
-<meta property="og:image" content="assets/retrato.webp">
+<meta property="og:image" content="https://freddy-lemon.vercel.app/assets/retrato.webp">
 <link rel="icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/retrato.webp">
+<link rel="preload" as="font" type="font/woff2" href="assets/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/hero-quirofano.webp">
 <script>document.documentElement.classList.add('js')</script>
 <style>
-:root{
-  --bg:#F3F6FB; --paper:#FFFFFF; --ice:#E7EEFA; --line:#DCE4F1;
-  --ink:#0A1633; --ink-2:#55637E; --ink-3:#8C99B2;
-  --blue:#2457D6; --blue-2:#3B6EEA; --blue-soft:#DCE6FB;
-  --navy:#07122B; --navy-2:#0D1C3D;
-  --r-xl:32px; --r-lg:24px; --r-md:16px;
-  --ease:cubic-bezier(.2,.7,.1,1);
-  --sh:0 24px 60px -24px rgba(16,40,96,.28), 0 2px 6px rgba(16,40,96,.06);
-}
+@font-face{font-family:Inter;src:url(assets/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--bg:#F4F9FE;--ink:#0B101C;--mut:#5D6678;--blue:#2F6FED;--blue2:#4C7DF7;--line:#D8E1EE;--disc:#ECEEF1;--dark:#05080F;--pad:clamp(18px,7.4vw,116px);--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
-h1,h2,h3{letter-spacing:-.035em;line-height:1.04;font-weight:600}
-h2{font-size:clamp(34px,4.6vw,58px)}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:var(--blue);letter-spacing:.01em}
-.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--blue-soft)}
-.muted{color:var(--ink-2)}
-.btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 8px 0 24px;border-radius:999px;font-weight:500;font-size:15px;transition:transform .4s var(--ease),background .3s,box-shadow .4s}
-.btn .ar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;transition:transform .4s var(--ease)}
-.btn:hover .ar{transform:rotate(-45deg)}
-.btn-blue{background:var(--blue);color:#fff;box-shadow:0 14px 30px -12px rgba(36,87,214,.7)}
-.btn-blue .ar{background:#fff;color:var(--blue)}
-.btn-blue:hover{background:var(--blue-2);transform:translateY(-2px)}
-.btn-glass{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-right:24px}
-.btn-glass:hover{background:rgba(255,255,255,.24)}
-.btn-line{border:1px solid var(--line);background:var(--paper);padding-right:8px}
-.btn-line .ar{background:var(--ink);color:#fff}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}svg{height:auto}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(31px,3.7vw,54px)}
+.mut{color:var(--mut)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:#2a3348;margin-bottom:16px}
+.tag:after{content:"";width:58px;height:1px;background:linear-gradient(90deg,#8b97ad,transparent)}
+section{position:relative}
+.sec{padding:clamp(76px,9vw,140px) var(--pad)}
 
-/* reveal */
-.js .rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.js .rv.in{opacity:1;transform:none}
-.js .rv-d1{transition-delay:.08s}.js .rv-d2{transition-delay:.16s}.js .rv-d3{transition-delay:.24s}
-.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.16em;margin-bottom:-.16em}
-.split .w>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
-.split.in .w>span{transform:none}
-
-/* header */
-header{position:fixed;top:18px;left:0;right:0;z-index:50;pointer-events:none}
-.nav{pointer-events:auto;width:min(1240px,100% - 28px);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px;padding:0 8px 0 22px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);transition:background .4s,border-color .4s,box-shadow .4s}
-.nav .logo{height:24px;transition:filter .4s}
-.nav nav{display:flex;gap:4px}
-.nav nav a{font-size:14px;color:rgba(255,255,255,.86);padding:8px 14px;border-radius:999px;transition:background .3s,color .3s}
-.nav nav a:hover{background:rgba(255,255,255,.14);color:#fff}
-.nav .cta{height:48px;padding:0 20px;border-radius:999px;background:#fff;color:var(--ink);font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;transition:background .3s,color .3s}
-.nav .cta i{width:7px;height:7px;border-radius:50%;background:#22C08B;box-shadow:0 0 0 0 rgba(34,192,139,.6);animation:ping 2.2s infinite}
-@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,192,139,.55)}80%,100%{box-shadow:0 0 0 9px rgba(34,192,139,0)}}
-header.solid .nav{background:rgba(255,255,255,.82);border-color:rgba(10,22,51,.06);box-shadow:0 10px 30px -18px rgba(16,40,96,.35)}
-header.solid .nav .logo{filter:brightness(0) saturate(100%) invert(9%) sepia(32%) saturate(3000%) hue-rotate(208deg)}
-header.solid .nav nav a{color:var(--ink-2)}
-header.solid .nav nav a:hover{background:var(--ice);color:var(--ink)}
-header.solid .nav .cta{background:var(--ink);color:#fff}
-.burger{display:none;width:48px;height:48px;border-radius:50%;background:#fff;place-items:center}
-.burger span{display:block;width:18px;height:1.6px;background:var(--ink);position:relative}
-.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.6px;background:var(--ink);transition:transform .3s}
-.burger span::before{top:-6px}.burger span::after{top:6px}
-.menu-open .burger span{background:transparent}
-.menu-open .burger span::before{transform:translateY(6px) rotate(45deg)}
-.menu-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
-.mmenu{position:fixed;inset:0;z-index:40;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 28px;gap:6px;clip-path:circle(0 at calc(100% - 44px) 50px);transition:clip-path .7s var(--ease)}
-.menu-open .mmenu{clip-path:circle(150% at calc(100% - 44px) 50px)}
-.mmenu a{font-size:38px;font-weight:600;letter-spacing:-.03em}
-.mmenu a.w{font-size:16px;font-weight:500;margin-top:26px;color:#9FB6EA}
+/* botón partido */
+.btn{display:inline-flex;align-items:center;background:linear-gradient(90deg,var(--blue2),var(--blue));border-radius:99px;padding:2px;font-size:15px;font-weight:500;color:var(--blue);white-space:nowrap}
+.btn span{background:#fff;border-radius:99px;padding:11px 20px;transition:padding .45s cubic-bezier(.2,.8,.2,1)}
+.btn i{width:46px;display:grid;place-items:center;color:#fff}
+.btn svg{width:17px;height:17px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.btn:hover span{padding-right:32px}.btn:hover svg{transform:translateX(3px)}
+.solid{display:inline-flex;align-items:center;gap:14px;background:var(--blue);color:#fff;border-radius:99px;padding:6px 6px 6px 20px;font-weight:500;font-size:15px}
+.solid i{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;transition:transform .4s}
+.solid svg{width:16px;height:16px}.solid:hover i{transform:rotate(45deg)}
 
 /* hero */
-.hero{padding:12px;height:100svh;min-height:680px}
-.hero-in{position:relative;height:100%;border-radius:var(--r-xl);overflow:hidden;background:var(--navy);color:#fff;isolation:isolate}
-.hero-bg{position:absolute;inset:0;z-index:-3;background:radial-gradient(ellipse 60% 80% at 78% 55%,#1A3D58 0%,#0C2238 45%,#060F24 100%)}
-.hero-ph{position:absolute;right:4%;bottom:0;height:96%;width:auto;z-index:-2;transform:scale(1.06);transform-origin:50% 100%;transition:transform 2.4s var(--ease);-webkit-mask-image:radial-gradient(ellipse 70% 85% at 50% 45%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 85% at 50% 45%,#000 55%,transparent 100%)}
-.loaded .hero-ph{transform:scale(1)}
-.hero-in::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,15,36,.85) 0%,rgba(6,15,36,.35) 45%,rgba(6,15,36,0) 70%),linear-gradient(0deg,rgba(6,15,36,.7),transparent 30%)}
-.hero-grid{position:absolute;inset:0;z-index:-1;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse at 75% 45%,#000 0%,transparent 60%);-webkit-mask-image:radial-gradient(ellipse at 75% 45%,#000 0%,transparent 60%)}
-.hero-copy{position:absolute;left:clamp(24px,5vw,72px);bottom:clamp(120px,17vh,170px);max-width:640px}
-.hero-copy .tag{display:inline-flex;align-items:center;gap:10px;height:36px;padding:0 16px 0 6px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13px;color:#DCE6FB}
-.hero-copy .tag b{height:24px;padding:0 10px;border-radius:999px;background:var(--blue);color:#fff;font-weight:500;font-size:12px;display:inline-flex;align-items:center}
-.hero h1{font-size:clamp(42px,6.4vw,88px);margin:24px 0 22px;letter-spacing:-.045em;line-height:.98}
-.hero h1 em{font-style:normal;color:#9DB9FF}
-.hero p.lede{font-size:clamp(16px,1.3vw,18px);color:#C6D3EE;max-width:470px;font-weight:300}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.hud{position:absolute;inset:0;pointer-events:none}
-.hud .glass{position:absolute;width:270px}
-.hud .h1c{right:calc(4% + 330px);top:28%}
-.hud .h2c{right:3%;top:20%;width:230px}
-.hud .h3c{right:5%;bottom:150px;width:250px}
-.glass{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border-radius:22px;padding:18px;color:#fff;will-change:transform}
-.glass .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#A9BCE6}
-.glass .v{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-top:6px;line-height:1.15}
-.g-doc{display:flex;gap:14px;align-items:center}
-.g-doc img{width:58px;height:58px;border-radius:16px;object-fit:cover;object-position:50% 18%}
-.g-doc .n{font-weight:600;font-size:15px;line-height:1.2}
-.g-doc .s{font-size:12px;color:#A9BCE6;margin-top:3px;display:flex;align-items:center;gap:6px}
-.g-doc .s i{width:6px;height:6px;border-radius:50%;background:#22C08B}
-.scan{margin-top:14px;height:46px;position:relative;overflow:hidden}
-.scan svg{width:100%;height:100%}
-.scan path{fill:none;stroke:#9DB9FF;stroke-width:1.6;stroke-dasharray:420;stroke-dashoffset:420;animation:ecg 3.2s linear infinite}
-@keyframes ecg{0%{stroke-dashoffset:420}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-420}}
-.g-bar{display:flex;justify-content:space-between;align-items:end;margin-top:12px;font-size:12px;color:#A9BCE6}
-.g-bar .meter{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.15);margin-right:12px;overflow:hidden}
-.g-bar .meter b{display:block;height:100%;width:0;background:linear-gradient(90deg,#9DB9FF,#fff);border-radius:4px;transition:width 2s var(--ease) .8s}
-.loaded .g-bar .meter b{width:92%}
-.hero-foot{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.12);background:rgba(5,14,36,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.hero-foot div{padding:22px clamp(18px,2.6vw,36px);border-right:1px solid rgba(255,255,255,.1);font-size:13px;color:#A9BCE6;line-height:1.35}
-.hero-foot div:last-child{border:0}
-.hero-foot b{display:block;color:#fff;font-size:15px;font-weight:500;margin-bottom:2px}
-.js .hero .ld{opacity:0;transform:translateY(24px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
-.loaded .hero .ld{opacity:1;transform:none}
-.loaded .hero .ld.d1{transition-delay:.35s}.loaded .hero .ld.d2{transition-delay:.55s}.loaded .hero .ld.d3{transition-delay:.75s}.loaded .hero .ld.d4{transition-delay:.95s}
+.hero{padding:10px}
+.hcard{position:relative;height:calc(100svh - 20px);min-height:660px;max-height:1100px;border-radius:28px;overflow:hidden;background:#03060c;color:#fff;transform-origin:50% 100%;isolation:isolate}
+.hbg{position:absolute;inset:0;z-index:-2}
+.hbg img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover;object-position:60% 47%;-webkit-mask:linear-gradient(90deg,transparent,#000 42%);mask:linear-gradient(90deg,transparent,#000 42%)}
+.hcard:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(3,6,12,.6),transparent 22%,transparent 60%,rgba(3,6,12,.75)),radial-gradient(60% 80% at 0 40%,rgba(24,58,130,.35),transparent)}
+nav{position:absolute;z-index:5;top:22px;left:clamp(20px,5.6vw,88px);right:clamp(20px,5.6vw,88px);display:flex;align-items:center;justify-content:space-between}
+nav .logo img{width:74px}
+.links{display:flex;gap:4px;padding:4px;border-radius:99px;background:rgba(255,255,255,.09);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);font-size:14px}
+.links a{padding:9px 18px;border-radius:99px;color:rgba(255,255,255,.8);transition:.3s}
+.links a:first-child,.links a:hover{background:#fff;color:var(--ink)}
+.call{display:flex;align-items:center;background:#fff;color:var(--blue);border-radius:99px;padding:4px 4px 4px 18px;gap:12px;font-size:14px;font-weight:500}
+.call i{width:36px;height:36px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff}.call svg{width:18px;height:18px}
+.hcopy{position:absolute;left:clamp(20px,5.6vw,88px);top:clamp(128px,21svh,230px);width:min(620px,52%)}
+h1{font-size:clamp(36px,4.25vw,66px)}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+h1 .ln>span{display:inline-block}
+.pill{display:inline-block;vertical-align:-.1em;width:1.85em;height:.84em;border-radius:99px;overflow:hidden;margin-left:.12em}
+.pill img{width:100%;height:100%;object-fit:cover}
+.hcopy p{margin:18px 0 26px;max-width:430px;color:rgba(255,255,255,.76);font-size:16px}
+.hud{position:absolute;left:clamp(20px,5.6vw,88px);right:clamp(20px,5.6vw,88px);bottom:34px;display:flex;align-items:flex-end;gap:16px;pointer-events:none}
+.gl{border-radius:20px;backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3)}
+.g1{background:rgba(250,252,255,.94);color:var(--ink);padding:18px 20px;width:350px;box-shadow:0 0 0 7px rgba(255,255,255,.16);margin-right:auto}
+.g1 .row{display:flex;justify-content:space-between;font-size:12.5px;color:#465067}
+.g1 b{display:block;font-size:21px;color:var(--ink);font-weight:600;letter-spacing:-.03em}
+.g1 .row>div:last-child{text-align:right}
+.ruler{display:flex;gap:3px;height:28px;margin-top:8px}
+.ruler i{flex:1;border-radius:2px;background:#c9d9fb}.ruler i.on{background:var(--blue)}
+.g2{background:rgba(120,150,200,.2);border:1px solid rgba(255,255,255,.16);padding:16px;width:200px;text-align:center}
+.g2 svg{width:116px;display:block;margin:0 auto -27px}
+.g2 .n{font-size:27px;font-weight:600;letter-spacing:-.04em;line-height:1.1;margin-bottom:5px}
+.g2 small{font-size:11.5px;color:rgba(255,255,255,.75);display:block;line-height:1.35}
+.g2 .duo{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+.g2 .duo div{background:rgba(255,255,255,.12);border-radius:12px;padding:9px 4px;font-size:12.5px;font-weight:600;line-height:1.3}
+.g3{background:rgba(244,248,255,.93);color:var(--ink);padding:16px;width:290px;box-shadow:0 0 0 7px rgba(255,255,255,.16)}
+.msg{display:flex;gap:8px;align-items:flex-end;font-size:12.5px;line-height:1.35;margin-bottom:9px}
+.msg span{background:#fff;padding:8px 11px;border-radius:13px 13px 13px 4px;box-shadow:0 1px 4px rgba(20,40,90,.07)}
+.msg.d{justify-content:flex-end}.msg.d span{background:#E3EDFF;border-radius:13px 13px 4px 13px}
+.msg img{width:26px;height:26px;border-radius:50%;object-fit:cover;object-position:50% 14%;background:#BFD2F7}
+.g3 b{display:block;font-size:15px;margin-top:12px;letter-spacing:-.02em}.g3 small{font-size:12.5px;color:var(--mut)}
 
-/* stage (sobre) */
-.stage{position:relative;height:230vh}
-.stage-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
-.wm{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:clamp(90px,17vw,270px);font-weight:700;letter-spacing:-.06em;line-height:1;white-space:nowrap;background:linear-gradient(180deg,#D6E1F4 0%,rgba(214,225,244,.15) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
-.core{position:relative;width:clamp(230px,24vw,330px);aspect-ratio:3/4;border-radius:200px 200px 30px 30px;overflow:hidden;box-shadow:var(--sh);z-index:3}
-.core img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.core::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
-.fl{position:absolute;z-index:2;will-change:transform}
-.fl .ph{border-radius:20px;overflow:hidden;box-shadow:var(--sh);background:#fff;padding:6px}
-.fl .ph img{border-radius:15px;width:100%;height:100%;object-fit:cover}
-.fl .chip{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:var(--sh);font-size:12px;color:var(--ink-2);white-space:nowrap;line-height:1.25}
-.fl .chip b{display:block;font-size:20px;color:var(--ink);letter-spacing:-.03em}
-.f1{left:16%;top:15%}.f1 .ph{width:200px;height:140px}.f1 .chip{right:-34px;bottom:-24px}
-.f2{right:14%;top:13%}.f2 .ph{width:170px;height:210px}.f2 .chip{left:-48px;bottom:24px}
-.f3{left:13%;bottom:12%}.f3 .ph{width:180px;height:220px}.f3 .chip{right:-58px;top:26px}
-.f4{right:15%;bottom:14%}.f4 .ph{width:220px;height:150px}.f4 .chip{left:-30px;top:-26px}
-.stage-cap{position:absolute;bottom:5vh;left:50%;transform:translateX(-50%);text-align:center;font-size:13px;color:var(--ink-3);display:flex;flex-direction:column;align-items:center;gap:10px}
-.stage-cap .ln{width:1px;height:42px;background:linear-gradient(var(--ink-3),transparent)}
+/* disco */
+.stage{height:230vh}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.disc{--d:min(76svh,56vw);position:relative;width:var(--d);height:var(--d)}
+.disc .c{position:absolute;inset:0;border-radius:50%;background:var(--disc)}
+.disc .ring{position:absolute;inset:-12%;border-radius:50%;border:1.5px dashed #cdd6e3;animation:sp 90s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.word{position:absolute;left:50%;top:22%;transform:translateX(-50%);font-size:calc(var(--d)*.158);font-weight:500;letter-spacing:-.03em;color:#C2C6CD;line-height:1;white-space:nowrap}
+.word span{display:inline-block}
+.clip{position:absolute;inset:-14% 0 0;border-radius:0 0 calc(var(--d)/2) calc(var(--d)/2);overflow:hidden;pointer-events:none}
+.clip img{position:absolute;left:50%;bottom:-9%;height:78%;max-width:none;transform:translateX(-50%)}
+.st{position:absolute;text-align:center;width:calc(var(--d)*.21)}
+.st b{display:block;font-size:clamp(19px,1.8vw,28px);font-weight:600;letter-spacing:-.03em;line-height:1.15}.st small{font-size:13px;color:var(--mut);line-height:1.3;display:block}
+.st.a{left:39.5%;top:7%}.st.b{left:3.5%;top:45%}.st.e{right:3.5%;top:45%}
+.disc .btn{position:absolute;left:50%;bottom:6%;translate:-50% 0;box-shadow:0 10px 30px rgba(20,50,120,.25)}
+.fl{position:absolute;width:clamp(170px,17vw,270px);aspect-ratio:1.42;border-radius:18px;overflow:hidden;box-shadow:0 22px 50px -18px rgba(18,42,96,.35)}
+.fl img{width:100%;height:100%;object-fit:cover}
+.fl.f1{left:9%;top:11%}.fl.f2{right:9%;top:8%}.fl.f3{left:7%;bottom:9%}.fl.f4{right:8%;bottom:11%}
 
-.about{padding:40px 0 140px}
-.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,6vw,110px);align-items:start}
-.about h2{margin-top:22px}
-.about .txt p{color:var(--ink-2);font-size:17px;margin-bottom:18px}
-.about blockquote{margin-top:34px;padding:26px 28px;border-radius:var(--r-lg);background:var(--paper);border:1px solid var(--line);font-size:19px;letter-spacing:-.015em;line-height:1.45;position:relative}
-.about blockquote::before{content:"“";position:absolute;top:-22px;left:22px;font-size:72px;line-height:1;color:var(--blue);font-weight:600}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}
-.fact{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px 24px;transition:transform .5s var(--ease),box-shadow .5s,border-color .5s}
-.fact:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:transparent}
-.fact .ic{width:44px;height:44px;border-radius:14px;background:var(--ice);color:var(--blue);display:grid;place-items:center;margin-bottom:34px}
-.fact .ic svg{width:21px;height:21px}
-.fact b{display:block;font-size:30px;letter-spacing:-.04em;font-weight:600;line-height:1}
-.fact span{display:block;font-size:14px;color:var(--ink-2);margin-top:10px;line-height:1.45}
+/* frase */
+.say{padding:clamp(80px,11vw,170px) var(--pad);max-width:1280px;margin:auto}
+.say p{font-size:clamp(27px,3.7vw,54px);font-weight:500;letter-spacing:-.035em;line-height:1.2}
+.say .w{color:#0B101C}
 
-/* especialidad */
-.esp{padding:130px 0;background:var(--paper);border-radius:var(--r-xl) var(--r-xl) 0 0}
-.sec-head{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-bottom:58px}
-.sec-head h2{margin-top:20px}
-.sec-head .r p{color:var(--ink-2);margin-bottom:24px;max-width:430px}
-.acc{display:flex;gap:12px;height:clamp(460px,58vh,580px)}
-.ac{position:relative;flex:1;border-radius:var(--r-lg);overflow:hidden;cursor:pointer;transition:flex 1s var(--ease);min-width:0;background:var(--navy)}
-.ac.on{flex:3.4}
-.ac img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),opacity .6s}
-.ac:not(.on) img{opacity:.72;transform:scale(1.08)}
-.ac::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,14,36,.88),rgba(5,14,36,0) 60%)}
-.ac .n{position:absolute;top:18px;left:18px;z-index:2;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:13px;font-weight:500}
-.ac .ct{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;color:#fff}
-.ac h3{font-size:clamp(20px,1.9vw,26px);white-space:nowrap}
-.ac:not(.on) h3{font-size:16px;white-space:normal}
-.ac .ct p{font-size:15px;color:#C6D3EE;max-width:440px;max-height:0;opacity:0;overflow:hidden;transition:max-height .9s var(--ease),opacity .6s,margin .6s}
-.ac.on .ct p{max-height:140px;opacity:1;margin-top:12px;transition-delay:.25s}
+/* servicios */
+.serv{display:grid;grid-template-columns:minmax(230px,300px) 1fr;gap:26px 56px;padding-right:0;overflow:hidden}
+.serv h2{grid-column:2;max-width:14em}
+.sl{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.sl .arr{margin-top:auto}
+.arr{display:flex;gap:9px}
+.arr button{width:46px;height:46px;border-radius:50%;border:1.5px solid #a9c3f8;color:var(--blue);display:grid;place-items:center;transition:.3s}
+.arr button:hover,.arr button.n{background:var(--blue);border-color:var(--blue);color:#fff}.arr svg{width:18px;height:18px}.arr .p svg{transform:scaleX(-1)}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-right:var(--pad);min-width:0}
+.track::-webkit-scrollbar{display:none}
+.sv{position:relative;flex:0 0 clamp(270px,26vw,400px);aspect-ratio:.8;border-radius:var(--r);overflow:hidden;scroll-snap-align:start;color:#fff}
+.sv img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.sv:hover img{transform:scale(1.06)}
+.sv div{position:absolute;left:0;right:0;bottom:0;padding:90px 22px 22px;background:linear-gradient(transparent,rgba(4,10,24,.88) 62%)}
+.sv h3{font-size:22px;margin-bottom:7px}.sv p{font-size:14.5px;line-height:1.42;color:rgba(255,255,255,.82)}
 
 /* trayectoria */
-.tray{padding:130px 0 150px;background:var(--paper)}
-.tray-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(40px,7vw,120px)}
-.tray .side{position:sticky;top:130px;align-self:start}
-.tray .side h2{margin:20px 0 22px}
-.tray .side p{color:var(--ink-2);margin-bottom:30px;max-width:380px}
-.tl{position:relative;padding-left:38px}
-.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line);border-radius:2px}
-.tl .fill{position:absolute;left:7px;top:8px;width:2px;height:0;background:var(--blue);border-radius:2px}
-.ti{position:relative;padding:0 0 56px}
-.ti:last-child{padding-bottom:0}
-.ti::before{content:"";position:absolute;left:-38px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--line);transition:border-color .5s,background .5s,box-shadow .5s}
-.ti.on::before{border-color:var(--blue);background:var(--blue);box-shadow:0 0 0 6px var(--blue-soft)}
-.ti .yr{font-size:13px;color:var(--blue);font-weight:500;letter-spacing:.02em}
-.ti h3{font-size:clamp(22px,2.2vw,30px);margin:8px 0 12px}
-.ti p{color:var(--ink-2);max-width:560px}
-.ti .pill{display:inline-block;margin-top:16px;font-size:12px;padding:6px 12px;border-radius:999px;background:var(--ice);color:var(--ink-2)}
+.white{background:#fff}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-bottom:44px}
+.head .side{max-width:370px}.head .side p{margin-bottom:18px}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.dc{background:#F5F7FA;border-radius:var(--r);padding:26px;display:grid;grid-template-columns:1fr 38%;gap:22px;min-height:290px;transition:background .4s}
+.dc:hover{background:#EDF3FE}
+.dc .t{display:flex;flex-direction:column}
+.dc .pl{align-self:flex-start;background:#fff;color:var(--blue);border-radius:9px;padding:6px 12px;font-size:13px;font-weight:500;margin-bottom:auto}
+.dc h3{font-size:clamp(20px,1.7vw,25px);margin:26px 0 8px}.dc p{font-size:14.5px;color:var(--mut)}
+.dc .im{border-radius:16px;background:#C9DAF6;overflow:hidden;position:relative}
+.dc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-/* lupas */
-.lupa{padding:12px;background:var(--paper)}
-.lupa-in{border-radius:var(--r-xl);background:var(--navy);color:#fff;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;min-height:640px;position:relative}
-.lupa-img{position:relative;overflow:hidden}
-.lupa-img img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:50% 60%;will-change:transform}
-.lupa-txt{padding:clamp(40px,6vw,90px);display:flex;flex-direction:column;justify-content:center}
-.lupa-txt .eyebrow{color:#9DB9FF}.lupa-txt .eyebrow::before{background:#9DB9FF;box-shadow:0 0 0 4px rgba(157,185,255,.2)}
-.lupa-txt h2{margin:20px 0 22px}
-.lupa-txt p{color:#B5C4E3;max-width:460px}
-.lupa-txt .em{color:#fff;font-size:19px;margin-top:22px;letter-spacing:-.01em}
-.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:40px}
-.mini div{border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:18px}
-.mini b{display:block;font-size:12px;color:#9DB9FF;font-weight:500}
-.mini span{display:block;font-size:14px;margin-top:6px;line-height:1.35;color:#E3EAF8}
-.lens{position:absolute;width:190px;height:190px;border-radius:50%;border:1px solid rgba(255,255,255,.55);box-shadow:0 0 0 999px rgba(5,14,36,.0),inset 0 0 40px rgba(157,185,255,.25);pointer-events:none;left:25%;top:50%;transform:translate(-50%,-50%);transition:opacity .4s;backdrop-filter:brightness(1.18) contrast(1.06);-webkit-backdrop-filter:brightness(1.18) contrast(1.06)}
-.lens::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px dashed rgba(255,255,255,.3);animation:spin 18s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-/* quirófano */
-.qx{padding:140px 0 120px;overflow:hidden}
-.qx .sec-head{margin-bottom:50px}
-.strip{display:flex;gap:16px;will-change:transform;padding-left:max(20px,calc((100vw - 1240px)/2))}
-.strip figure{flex:0 0 auto;height:clamp(300px,42vw,520px);border-radius:var(--r-lg);overflow:hidden;position:relative;box-shadow:var(--sh)}
-.strip figure img{height:100%;width:auto;object-fit:cover;transition:transform 1.2s var(--ease)}
-.strip figure:hover img{transform:scale(1.05)}
-.strip figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px;font-size:12px;font-weight:500}
+/* lupa */
+.loupe{padding:10px}
+.lc{position:relative;height:min(92svh,900px);border-radius:28px;overflow:hidden;background:#04101f;color:#fff;--x:62%;--y:52%;--rad:24vmin}
+.lc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.lc .bl{filter:blur(13px) brightness(.55);transform:scale(1.08)}
+.lc .sh{clip-path:circle(var(--rad) at var(--x) var(--y))}
+.lc .rg{position:absolute;left:var(--x);top:var(--y);width:calc(var(--rad)*2);height:calc(var(--rad)*2);translate:-50% -50%;border-radius:50%;box-shadow:0 0 0 1.5px rgba(255,255,255,.75),0 0 0 10px rgba(255,255,255,.12),inset 0 0 50px rgba(90,150,255,.35);pointer-events:none}
+.lc .tx{position:absolute;left:clamp(20px,5.6vw,88px);bottom:clamp(30px,6vw,80px);max-width:460px;z-index:2}
+.lc .tx p{margin-top:16px;color:rgba(255,255,255,.82)}
+.lc .tag,.iron .tag{color:#C6D7FA}
 
 /* ironman */
-.iron{padding:12px}
-.iron-in{border-radius:var(--r-xl);background:linear-gradient(160deg,#0B1A3C,#050C20 70%);color:#fff;padding:clamp(48px,7vw,110px) clamp(24px,5vw,80px);position:relative;overflow:hidden}
-.iron-in::before{content:"70.3";position:absolute;right:-2%;top:-6%;font-size:clamp(160px,26vw,380px);font-weight:700;letter-spacing:-.06em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(157,185,255,.16)}
-.iron-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,90px);align-items:center;position:relative}
-.iron .eyebrow{color:#9DB9FF}.iron .eyebrow::before{background:#9DB9FF;box-shadow:0 0 0 4px rgba(157,185,255,.2)}
-.iron h2{margin:20px 0 24px}
-.iron p{color:#B5C4E3;max-width:480px}
-.badge{display:inline-flex;align-items:center;gap:10px;margin-top:30px;height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(157,185,255,.35);font-size:13px;font-weight:500;letter-spacing:.06em}
-.legs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:40px}
-.leg{border-top:1px solid rgba(255,255,255,.16);padding-top:16px}
-.leg b{display:block;font-size:clamp(28px,3vw,40px);font-weight:600;letter-spacing:-.04em;line-height:1}
-.leg b small{font-size:.45em;font-weight:500;color:#9DB9FF;margin-left:4px;letter-spacing:0}
-.leg span{font-size:13px;color:#9FB0D2}
-.iron-ph{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.iron-ph figure{border-radius:var(--r-lg);overflow:hidden;position:relative;aspect-ratio:3/4}
-.iron-ph figure:nth-child(2){margin-top:70px}
-.iron-ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);will-change:transform}
-.iron-ph figcaption{position:absolute;left:12px;top:12px;background:rgba(5,14,36,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:12px}
+.iron{padding:10px}
+.ic{position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(70% 70% at 50% 45%,#17469f,#071430 65%,#040a18);color:#fff;height:min(100svh,940px);min-height:720px}
+.ic .big{position:absolute;left:50%;top:9%;transform:translateX(-50%);font-size:min(39vw,59svh);font-weight:700;letter-spacing:-.07em;line-height:.9;color:rgba(255,255,255,.13);white-space:nowrap}
+.ic .man{position:absolute;left:50%;bottom:0;height:86%;max-width:none;translate:-50% 0;-webkit-mask:linear-gradient(#000 70%,transparent 98%);mask:linear-gradient(#000 70%,transparent 98%)}
+.ic .man{-webkit-mask-image:linear-gradient(#000 70%,transparent 98%),linear-gradient(90deg,transparent,#000 13%);mask-image:linear-gradient(#000 70%,transparent 98%),linear-gradient(90deg,transparent,#000 13%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.ic .tx{position:absolute;left:clamp(20px,5.6vw,88px);top:clamp(40px,12svh,130px);max-width:350px}
+.ic .tx p{margin-top:16px;color:rgba(255,255,255,.76);font-size:15.5px}
+.km{position:absolute;right:clamp(20px,5.6vw,88px);bottom:52px;display:grid;gap:22px;text-align:right}
+.km b{font-size:clamp(34px,4.2vw,62px);font-weight:600;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}.km b em{font-style:normal;font-size:.42em;letter-spacing:0;opacity:.7;margin-left:4px}
+.km small{display:block;font-size:14px;color:rgba(255,255,255,.7)}
+.fin{position:absolute;left:clamp(20px,5.6vw,88px);bottom:52px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:14px 18px;font-size:14px;line-height:1.35}
+.fin b{font-size:22px;display:block;letter-spacing:-.03em}
 
 /* faq */
-.faq{padding:140px 0}
-.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px)}
-.faq-card{border-radius:var(--r-xl);overflow:hidden;position:relative;min-height:560px;position:sticky;top:110px;align-self:start}
-.faq-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.faq-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,14,36,.9),rgba(5,14,36,0) 55%)}
-.faq-card .c{position:absolute;left:28px;right:28px;bottom:28px;z-index:2;color:#fff}
-.faq-card .c h3{font-size:28px;margin-bottom:10px}
-.faq-card .c p{color:#C6D3EE;font-size:15px;margin-bottom:22px}
-.faq h2{margin:20px 0 40px}
-.qa{border-bottom:1px solid var(--line)}
-.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:26px 0;font-size:clamp(17px,1.5vw,20px);font-weight:500;letter-spacing:-.015em}
-.qa .pl{flex:0 0 40px;height:40px;border-radius:50%;background:var(--paper);border:1px solid var(--line);position:relative;transition:background .4s,border-color .4s,transform .5s var(--ease)}
-.qa .pl::before,.qa .pl::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:var(--ink);transform:translate(-50%,-50%);transition:background .4s,transform .5s var(--ease)}
-.qa .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
-.qa.open .pl{background:var(--blue);border-color:var(--blue);transform:rotate(180deg)}
-.qa.open .pl::before{background:#fff}.qa.open .pl::after{background:#fff;transform:translate(-50%,-50%) rotate(0)}
-.qa .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
-.qa.open .a{grid-template-rows:1fr}
-.qa .a>div{overflow:hidden}
-.qa .a p{color:var(--ink-2);padding:0 60px 28px 0;font-size:16px}
+.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:46px;align-items:start}
+.fq figure{border-radius:var(--r);overflow:hidden;aspect-ratio:1.5;margin-bottom:26px}.fq figure img{width:100%;height:100%;object-fit:cover}
+.fq .q h3{font-size:clamp(26px,2.5vw,36px);margin-bottom:20px}
+.fh{text-align:center;margin-bottom:48px}
+.fi{background:#fff;border-radius:16px;margin-bottom:10px;box-shadow:0 1px 0 #e6edf6}
+.fi button{width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:19px 20px;font-weight:500;font-size:16px;line-height:1.35}
+.fi i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);position:relative}
+.fi i:before,.fi i:after{content:"";position:absolute;left:9px;right:9px;top:14.25px;height:1.5px;background:#fff;transition:transform .4s}
+.fi i:after{transform:rotate(90deg)}.fi.o i:after{transform:none}
+.fi .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}
+.fi.o .a{grid-template-rows:1fr}.fi .a p{overflow:hidden;color:var(--mut);font-size:15px;padding:0 20px;visibility:hidden;transition:visibility .45s}.fi.o .a p{visibility:visible}.fi .a p:after{content:"";display:block;height:20px}
 
-/* orbit cta */
-.orbit{position:relative;height:clamp(640px,95vh,860px);display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 50%,#fff 0%,var(--bg) 60%)}
-.ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid var(--line);transform:translate(-50%,-50%)}
-.r1{width:min(560px,86vw);height:min(560px,86vw)}
-.r2{width:min(880px,140vw);height:min(880px,140vw);border-style:dashed}
-.spin{position:absolute;inset:0;animation:spin 60s linear infinite}
-.r2 .spin{animation-duration:90s;animation-direction:reverse}
-.av{position:absolute;width:var(--s,64px);height:var(--s,64px);border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:var(--sh);left:50%;top:50%;margin:calc(var(--s,64px)/-2) 0 0 calc(var(--s,64px)/-2)}
-.av img{width:100%;height:100%;object-fit:cover;animation:spin 60s linear infinite reverse}
-.r2 .av img{animation-duration:90s;animation-direction:normal}
-.orbit .c{position:relative;z-index:2;text-align:center;max-width:560px;padding:0 20px}
-.orbit h2{margin:20px auto 18px;font-size:clamp(32px,3.6vw,48px);max-width:420px}
-.orbit p{color:var(--ink-2);margin:0 auto 32px;max-width:400px}
+/* órbita */
+.orb{height:min(100svh,860px);display:grid;place-items:center;overflow:hidden}
+.ow{--o:min(76svh,640px);position:relative;width:var(--o);height:var(--o);display:grid;place-items:center}
+.or{position:absolute;border-radius:50%;border:1.5px dashed #c6d0df;animation:sp 44s linear infinite}
+.or.o1{inset:0}.or.o2{inset:13%;animation-duration:32s;animation-direction:reverse}
+.or a,.or span{position:absolute;width:calc(var(--o)*.115);height:calc(var(--o)*.115);margin:calc(var(--o)*-.0575);border-radius:50%;overflow:hidden;animation:sp 44s linear infinite reverse;box-shadow:0 6px 18px rgba(20,40,90,.18);background:#C9DAF6}
+.or.o2 span{animation-duration:32s;animation-direction:normal}
+.or img{width:100%;height:100%;object-fit:cover}
+.oc{position:relative;text-align:center;width:62%}
+.oc h2{font-size:clamp(27px,3.1vw,44px);margin-bottom:22px}
+.ow>.gh{position:absolute;width:52%;opacity:.5;filter:drop-shadow(0 20px 30px rgba(40,70,140,.12))}
 
-/* footer */
-footer{padding:12px}
-.ft{border-radius:var(--r-xl);background:var(--navy);color:#fff;padding:clamp(40px,6vw,80px) clamp(24px,5vw,70px) 0;overflow:hidden;position:relative}
-.ft-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;padding-bottom:60px;border-bottom:1px solid rgba(255,255,255,.1)}
-.ft-top h3{font-size:clamp(26px,2.6vw,36px);max-width:380px}
-.ft-top .col span{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7F92B8;margin-bottom:16px}
-.ft-top .col a,.ft-top .col p{display:block;color:#DCE4F4;font-size:15px;margin-bottom:8px;transition:color .3s}
-.ft-top .col a:hover{color:#9DB9FF}
-.ft-big{font-size:clamp(36px,13.6vw,220px);font-weight:700;letter-spacing:-.065em;line-height:.8;margin:50px 0 -0.06em;background:linear-gradient(180deg,#fff 10%,rgba(255,255,255,.05) 95%);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;user-select:none;text-align:center}
-.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:13px;color:#7F92B8;border-top:1px solid rgba(255,255,255,.1);position:relative;z-index:2;background:var(--navy)}
-.ft-bot img{height:22px}
-.ft-bot a{color:#B5C4E3}
+/* pie */
+.ft{padding:10px}
+.fc{background:var(--dark);color:#fff;border-radius:28px;padding:clamp(40px,6vw,84px) clamp(20px,5.6vw,88px) 30px;overflow:hidden}
+.fc .up{display:flex;justify-content:space-between;align-items:flex-start;gap:34px}
+.fc .up>div{max-width:350px}.fc .up p{color:#9aa5ba;font-size:15px;margin-bottom:16px}
+.fw{position:relative;margin:clamp(34px,5vw,70px) 0;font-size:min(15.6vw,238px);font-weight:500;letter-spacing:-.045em;line-height:1;color:#2C313B;display:flex;justify-content:space-between}
+.fw img{position:absolute;width:.62em;top:.3em;left:0;filter:drop-shadow(0 12px 24px rgba(60,110,255,.45))}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:34px;font-size:14.5px;color:#9aa5ba}
+.fg h4{color:#fff;font-weight:500;font-size:15px;margin-bottom:12px}.fg a{display:block;padding:5px 0}.fg a:hover{color:#fff}
+.cp{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #1a202c;margin-top:44px;padding-top:22px;font-size:13px;color:#8590a6}.cp a{color:#fff}
 
-.wa{position:fixed;right:20px;bottom:20px;z-index:45;width:58px;height:58px;border-radius:50%;background:#22C08B;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(34,192,139,.7);transform:scale(0);transition:transform .5s var(--ease)}
-.wa.show{transform:scale(1)}
-.wa svg{width:28px;height:28px;fill:#fff}
+/* barra que aparece */
+.bar{position:fixed;z-index:50;left:50%;top:max(12px,env(safe-area-inset-top));transform:translate(-50%,-150%);transition:transform .6s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;gap:18px;background:rgba(9,17,36,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:99px;padding:5px 5px 5px 20px}
+.bar.s{transform:translate(-50%,0)}.bar .logo img{width:50px}.bar .call{padding-left:16px}.bar .call i{width:32px;height:32px}
+.bar .links{background:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0}.bar .links a:first-child:not(:hover){background:none;color:rgba(255,255,255,.8)}
 
-/* responsive */
-@media (max-width:1320px){.hud .h1c{display:none}}
-@media (max-width:1060px){
-  .nav nav{display:none}.burger{display:grid}.nav .cta{display:none}
-  .hud{display:none}
-  .facts{grid-template-columns:repeat(2,1fr)}
-  .about-grid,.sec-head,.tray-grid,.iron-grid,.faq-grid,.lupa-in{grid-template-columns:1fr}
-  .tray .side,.faq-card{position:relative;top:0}
-  .faq-card{min-height:440px}
-  .lupa-img{min-height:420px}
-  .ft-top{grid-template-columns:1fr 1fr}
-  .f1{left:4%}.f2{right:3%}.f3{left:3%}.f4{right:3%}
+@media(max-width:820px){
+ .sec{padding:76px 18px}
+ .hero,.loupe,.iron,.ft{padding:8px}
+ nav{top:16px;left:16px;right:16px}nav .links,.bar .links{display:none}nav .logo img{width:62px}
+ .hcard{height:calc(100svh - 16px);min-height:640px;max-height:920px}
+ .hbg img{width:100%;height:100%;top:9%;object-position:62% 50%;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%)}
+ .hcard:before{background:linear-gradient(180deg,rgba(3,6,12,.93),rgba(3,6,12,.72) 32%,transparent 50%,transparent 70%,rgba(3,6,12,.7))}
+ .hcopy{left:18px;right:18px;width:auto;top:86px}
+ h1{font-size:clamp(33px,9.7vw,42px)}
+ .hcopy p{margin:12px 0 18px;font-size:15px;max-width:310px}
+ .hud{left:12px;right:12px;bottom:12px;gap:12px;align-items:stretch}
+ .g1{display:none}.g2{width:39%;padding:14px 10px}.g3{flex:1;width:auto;padding:12px;box-shadow:0 0 0 5px rgba(255,255,255,.16)}
+ .msg{font-size:12px;margin-bottom:7px}.g3 small{display:none}.g3 b{font-size:13.5px;margin-top:9px}.g2 .duo div{font-size:11.5px}.g2 svg{width:106px}.g2 .duo{grid-template-columns:1fr}
+ .disc{--d:min(96vw,54svh)}.disc .ring{inset:-7%}
+ .stage{height:200vh}
+ .word{font-size:calc(var(--d)*.162);top:23%}
+ .st{width:25%}.st b{font-size:16px}.st small{font-size:11.5px}.st.a{left:37.5%;top:5.5%}.st.b{left:1.5%;top:43%}.st.e{right:1.5%;top:43%}.clip img{height:75%}
+ .fl{width:41vw;border-radius:16px}
+ .fl.f1{left:4%;top:5.5%}.fl.f2{right:4%;top:8.5%}.fl.f3{left:4%;bottom:7.5%}.fl.f4{right:4%;bottom:5%}
+ .serv{display:flex;flex-direction:column;gap:20px;padding-right:0}
+ .serv h2{order:0;padding-right:18px}.sl{display:contents}.sl .tag{order:-1;margin:0}.sl p{order:1;padding-right:18px}.sl .btn{order:4;align-self:flex-start}.sl .arr{order:3;margin:0}.serv .track{order:2}
+ .sv{flex-basis:76vw;aspect-ratio:.76}
+ .head{flex-direction:column;align-items:flex-start;gap:18px;margin-bottom:30px}
+ .docs{grid-template-columns:1fr;gap:12px}
+ .dc{padding:18px;min-height:0;grid-template-columns:1fr 36%;gap:14px;position:sticky;top:calc(84px + var(--i)*12px);box-shadow:0 -10px 30px -18px rgba(20,40,90,.25);min-height:230px}
+ .lc{height:88svh;--rad:35vw}
+ .lc>img{object-position:62% 30%;height:78%}.lc:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 48%,#04101f 74%)}
+ .lc .tx{right:20px;bottom:30px}
+ .ic{height:auto;min-height:0;padding:36px 20px 26px;display:flex;flex-direction:column}
+ .ic .tx{position:static;max-width:none}
+ .ic .big{top:auto;bottom:46%;font-size:49vw;translate:0 40%}
+ .ic .man{position:relative;left:auto;translate:none;align-self:center;height:auto;width:88%;margin-top:22px;order:2}
+ .ic .km{position:relative;right:auto;bottom:auto;order:3;grid-template-columns:repeat(3,auto);justify-content:space-between;text-align:left;margin-top:-54px}
+ .fin{position:relative;left:auto;bottom:auto;order:4;margin-top:24px}
+ .fq{grid-template-columns:1fr;gap:28px}.fh{margin-bottom:30px;text-align:left}
+ .fq .l{order:2}
+ .orb{height:auto;padding:70px 0}.ow{--o:88vw}.oc{width:58%}.oc h2{font-size:24px;margin-bottom:16px}.oc .btn{font-size:14px}.oc .btn span{padding:10px 14px}.oc .btn i{width:38px}
+ .or.o1{inset:-5%}.or.o2{inset:8%}.or a,.or span{width:13vw;height:13vw;margin:-6.5vw}
+ .fc .up{flex-direction:column}.fg{grid-template-columns:1fr 1fr}.fg>div:first-child,.fg>div:last-child{grid-column:1/-1}
+ .fw{font-size:15.2vw}
 }
-@media (max-width:720px){
-  body{font-size:15px}
-  .hero{height:auto;min-height:0}
-  .hero-in{display:flex;flex-direction:column;padding-top:330px}
-  .hero-ph{right:50%;translate:50% 0;height:400px;top:60px;bottom:auto}
-  .hero-in::before{background:linear-gradient(0deg,rgba(6,15,36,1) 52%,rgba(6,15,36,.4) 64%,rgba(6,15,36,0) 80%)}
-  .hero-copy{position:relative;left:auto;bottom:auto;padding:0 22px 34px}
-  .hero h1{font-size:40px}
-  .hero-foot{position:relative}
-  .hero-foot{grid-template-columns:1fr 1fr}
-  .hero-foot div{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.1)}
-  .hero-foot div:nth-child(2){border-right:0}
-  .stage{height:auto}
-  .stage-pin{position:relative;height:auto;padding:90px 0 40px;display:flex;flex-direction:column;align-items:center}
-  .wm{top:150px;font-size:26vw}
-  .fl{position:relative;inset:auto!important;transform:none!important}
-  .fls{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:calc(100% - 40px);margin-top:28px}
-  .fl .ph{width:100%!important;height:150px!important}
-  .fl .chip{position:static;margin-top:8px;display:inline-block}
-  .stage-cap{display:none}
-  .about{padding-bottom:100px}
-  .acc{flex-direction:column;height:auto}
-  .ac{flex:none!important;height:96px;transition:height .9s var(--ease)}
-  .ac.on{height:380px}
-  .ac h3{white-space:normal}
-  .facts{gap:10px}.fact{padding:20px}.fact .ic{margin-bottom:22px}.fact b{font-size:24px}
-  .mini{grid-template-columns:1fr}
-  .iron-ph figure:nth-child(2){margin-top:40px}
-  .legs{gap:8px}
-  .orbit .av{--s:48px!important}
-  .ft-top{grid-template-columns:1fr}
-  .ft-bot{flex-direction:column;align-items:flex-start}
-  .esp,.tray,.qx,.faq{padding:90px 0}
-  .lens{display:none}
-  .qa .a p{padding-right:0}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .rv,.split .w>span,.js .hero .ld{opacity:1!important;transform:none!important}
-}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.stage{height:auto}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 20 20"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="up" viewBox="0 0 20 20"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-3.4-1.2-5.6-4.3-5.8-4.6-.2-.2-1.4-1.8-1.4-3.500 0-1.700.9-2.500 1.200-2.800.3-.3.7-.4.9-.4h.6c.2 0 .5 0 .7.6l1 2.300c0 .2.100.300 0 .5l-.4.6-.4.4c-.1.2-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.3.200.5.100.6 0l.9-1.100c.200-.300.4-.200.7-.100l2.100 1c.300.200.5.200.6.4 0 .1 0 .7-.2 1.300Z"/></symbol></svg>
 
-<header id="hd">
-  <div class="nav">
-    <a href="#top"><img class="logo" src="assets/logo.png" alt="FV — Freddy Velazquez"></a>
-    <nav>
-      <a href="#sobre">Sobre</a>
-      <a href="#especialidad">Especialidad</a>
-      <a href="#trayectoria">Trayectoria</a>
-      <a href="#ironman">Ironman</a>
-      <a href="#faq">Preguntas</a>
-    </nav>
-    <a class="cta" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener"><i></i>Agendar consulta</a>
-    <button class="burger" id="burger" aria-label="Menú"><span></span></button>
+<div class="bar" id="bar"><a class="logo" href="#inicio" aria-label="Inicio"><img src="assets/logo.png" alt=""></a><div class="links"><a href="#doctor">El doctor</a><a href="#especialidad">Especialidad</a><a href="#trayectoria">Trayectoria</a><a href="#preguntas">Preguntas</a></div><a class="call" data-wa href="#">Agendar <i><svg><use href="#wa"/></svg></i></a></div>
+
+<section class="hero" id="inicio"><div class="hcard">
+  <div class="hbg"><img src="assets/hero-quirofano.webp" alt="Dr. Freddy Velazquez operando en el quirófano" fetchpriority="high"></div>
+  <nav><a class="logo" href="#inicio" aria-label="Dr. Freddy Velazquez"><img src="assets/logo.png" alt="FV"></a>
+    <div class="links"><a href="#inicio">Inicio</a><a href="#doctor">El doctor</a><a href="#especialidad">Especialidad</a><a href="#trayectoria">Trayectoria</a><a href="#preguntas">Preguntas</a></div>
+    <a class="call" data-wa href="#">Agendar <i><svg><use href="#wa"/></svg></i></a></nav>
+  <div class="hcopy">
+    <h1><span class="ln"><span>Cirugía pediátrica</span></span><span class="ln"><span>con precisión <span class="pill"><img src="assets/quirofano-perfil.webp" alt="" style="object-position:50% 38%"></span></span></span><span class="ln"><span>milimétrica</span></span></h1>
+    <p>Dr. Freddy Velazquez. Cirugía mínimamente invasiva en recién nacidos, bebés y niños.</p>
+    <a class="solid" data-wa href="#">Agendar consulta <i><svg><use href="#up"/></svg></i></a>
   </div>
-</header>
-<div class="mmenu" id="mmenu">
-  <a href="#sobre">Sobre</a>
-  <a href="#especialidad">Especialidad</a>
-  <a href="#trayectoria">Trayectoria</a>
-  <a href="#ironman">Ironman</a>
-  <a href="#faq">Preguntas</a>
-  <a class="w" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener">WhatsApp · +595 992 792724 →</a>
-</div>
+  <div class="hud">
+    <div class="gl g1"><div class="row"><div>Edad de los pacientes<b>0 a 18 años</b></div><div>Título revalidado<b>Brasil</b></div></div><div class="row" style="margin-top:16px"><span>Incisiones</span><span>en milímetros</span></div><div class="ruler" id="ruler"></div></div>
+    <div class="gl g2"><svg viewBox="0 0 120 66" id="ga"></svg><div class="n"><span data-n="5">5</span>x</div><small>Ironman 70.3 Finisher</small><div class="duo"><div>Cape Town<small>Posgrado</small></div><div>Brasil<small>Revalidado</small></div></div></div>
+    <div class="gl g3" id="chat"><div class="msg"><span>Hola, quiero agendar una consulta para mi hijo.</span></div><div class="msg d"><span>¡Hola! Claro, ¿qué edad tiene?</span><img src="assets/dr-corte.webp" alt=""></div><div class="msg"><span>Tiene 8 meses.</span></div><div class="msg d"><span>Contanos el caso y coordinamos.</span><img src="assets/dr-corte.webp" alt=""></div><b>Escribinos por WhatsApp</b><small>Te guiamos desde el primer mensaje.</small></div>
+  </div>
+</div></section>
 
-<main id="top">
+<section class="stage" id="doctor"><div class="pin">
+  <div class="disc"><div class="ring"></div><div class="c"></div>
+    <div class="word" aria-hidden="true">VELAZQUEZ</div>
+    <div class="clip"><img src="assets/dr-corte.webp" alt="Dr. Freddy Velazquez, cirujano pediátrico"></div>
+    <div class="st a"><b>0–18 años</b><small>Desde recién nacidos</small></div>
+    <div class="st b"><b>Cape Town</b><small>Posgrado en Sudáfrica</small></div>
+    <div class="st e"><b>Brasil</b><small>Título revalidado</small></div>
+    <a class="btn" href="#trayectoria"><span>El doctor</span><i><svg><use href="#ar"/></svg></i></a>
+  </div>
+  <div class="fl f1"><img src="assets/q-monitor.webp" alt="Cirugía por video"></div>
+  <div class="fl f2"><img src="assets/q-cirukids.webp" alt="El doctor operando"></div>
+  <div class="fl f3"><img src="assets/q-sala.webp" alt="Equipo en el quirófano" style="object-position:50% 58%"></div>
+  <div class="fl f4"><img src="assets/consultorio.webp" alt="Consultorio de CirurKids" style="object-position:50% 34%"></div>
+</div></section>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-in" id="heroIn">
-    <div class="hero-bg"></div>
-    <img class="hero-ph" id="heroBg" src="assets/retrato.webp" alt="Dr. Freddy Velazquez, cirujano pediátrico">
-    <div class="hero-grid"></div>
+<section class="say"><p>El Dr. Freddy opera a quienes todavía no saben explicar dónde les duele. Cuanto más chica la incisión, menos trauma y más rápido el regreso a casa.</p></section>
 
-    <div class="hero-copy">
-      <div class="tag ld"><b>CirurKids</b>Ciudad del Este, Paraguay</div>
-      <h1 class="ld d1">Precisión milimétrica para los <em>más chiquitos.</em></h1>
-      <p class="lede ld d2">Dr. Freddy Velazquez, cirujano pediátrico dedicado a la cirugía mínimamente invasiva en recién nacidos, bebés y niños.</p>
-      <div class="ctas ld d3">
-        <a class="btn btn-blue" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener">Agendar consulta <span class="ar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-        <a class="btn btn-glass" href="#sobre">Conocer al doctor</a>
-      </div>
-    </div>
-
-    <div class="hud" id="hud">
-      <div class="glass ld d2 h2c" data-depth="14">
-        <div class="k">Formación</div>
-        <div class="v">University of Cape Town</div>
-        <div class="g-doc" style="margin-top:12px"><div class="s"><i></i>Posgrado · Sudáfrica</div></div>
-      </div>
-      <div class="glass ld d3 h1c" data-depth="28">
-        <div class="k">Técnica</div>
-        <div class="v">Cirugía mínimamente invasiva</div>
-        <div class="scan"><svg viewBox="0 0 260 46" preserveAspectRatio="none"><path d="M0 26 H70 L80 26 L88 10 L96 40 L104 4 L112 32 L120 26 H170 L178 20 L186 26 H260"/></svg></div>
-        <div class="g-bar"><div class="meter"><b></b></div>Incisiones de mm</div>
-      </div>
-      <div class="glass ld d4 h3c" data-depth="38">
-        <div class="k">Más allá del quirófano</div>
-        <div class="v">5x Ironman 70.3 Finisher</div>
-      </div>
-    </div>
-
-    <div class="hero-foot ld d4">
-      <div><b>Neonatos y bebés</b>Procedimientos mínimamente invasivos</div>
-      <div><b>Cape Town</b>Posgrado en Sudáfrica</div>
-      <div><b>Brasil</b>Médico revalidado</div>
-      <div><b>CirurKids</b>Sanatorio LeBlanc</div>
-    </div>
+<section class="sec serv" id="especialidad">
+  <h2>Cirugía mínimamente invasiva, pensada para bebés</h2>
+  <div class="sl"><span class="tag">[ESPECIALIDAD]</span><p class="mut">Cámara y microinstrumentos en lugar del bisturí tradicional, para un cuerpo que todavía está en formación.</p><a class="btn" data-wa href="#"><span>Consultar un caso</span><i><svg><use href="#ar"/></svg></i></a><div class="arr"><button class="p" aria-label="Anterior"><svg><use href="#ar"/></svg></button><button class="n" aria-label="Siguiente"><svg><use href="#ar"/></svg></button></div></div>
+  <div class="track" id="tr">
+    <article class="sv"><img loading="lazy" src="assets/q-mano.webp" alt=""><div><h3>Cirugía por video</h3><p>Incisiones milimétricas: menos dolor, menos cicatriz y una recuperación más rápida.</p></div></article>
+    <article class="sv"><img loading="lazy" src="assets/cirugia.webp" alt=""><div><h3>Neonatos y bebés</h3><p>Técnicas en recién nacidos que hace muy poca gente en el país.</p></div></article>
+    <article class="sv"><img loading="lazy" src="assets/lupa-rostro.webp" alt=""><div><h3>Visión ampliada</h3><p>Lupas hechas a medida para ver cada detalle en pacientes muy chiquitos.</p></div></article>
+    <article class="sv"><img loading="lazy" src="assets/consultorio.webp" alt=""><div><h3>Consulta y control</h3><p>En CirurKids, desde la primera consulta hasta el control post operatorio.</p></div></article>
+    <article class="sv"><img loading="lazy" src="assets/q-sala.webp" alt=""><div><h3>Equipo pediátrico</h3><p>Un quirófano enfocado en el paciente más chico, de principio a fin.</p></div></article>
   </div>
 </section>
 
-<!-- STAGE -->
-<section class="stage" id="sobre">
-  <div class="stage-pin" id="stagePin">
-    <div class="wm" id="wm">VELAZQUEZ</div>
-    <div class="core" id="core"><img src="assets/consultorio.webp" alt="Dr. Freddy Velazquez en su consultorio de CirurKids"></div>
-    <div class="fls">
-      <div class="fl f1" data-x="-1" data-y="-1"><div class="ph"><img src="assets/q-monitor.webp" alt="Cirugía por video" loading="lazy"></div><div class="chip"><b>mm</b>incisiones</div></div>
-      <div class="fl f2" data-x="1" data-y="-1"><div class="ph"><img src="assets/lupa-rostro.webp" alt="Lupas quirúrgicas a medida" loading="lazy"></div><div class="chip"><b>A medida</b>lupas quirúrgicas</div></div>
-      <div class="fl f3" data-x="-1" data-y="1"><div class="ph"><img src="assets/natacion.webp" alt="Ironman 70.3" loading="lazy"></div><div class="chip"><b>5x</b>Ironman 70.3</div></div>
-      <div class="fl f4" data-x="1" data-y="1"><div class="ph"><img src="assets/q-cirukids.webp" alt="Quirófano de CirurKids" loading="lazy"></div><div class="chip"><b>0 – 18</b>años</div></div>
-    </div>
-    <div class="stage-cap"><span>Seguí bajando</span><span class="ln"></span></div>
+<section class="sec white" id="trayectoria">
+  <div class="head"><div><span class="tag">[TRAYECTORIA]</span><h2>Una formación que<br>cruzó fronteras</h2></div><div class="side"><p class="mut">Tres países, un solo foco: el paciente pediátrico.</p><a class="btn" data-wa href="#"><span>Agendar consulta</span><i><svg><use href="#ar"/></svg></i></a></div></div>
+  <div class="docs">
+    <article class="dc" style="--i:0"><div class="t"><span class="pl">Paraguay</span><h3>Cirugía Pediátrica</h3><p>El comienzo de una carrera con un solo foco, de la consulta al quirófano.</p></div><div class="im"><img loading="lazy" src="assets/dr-corte.webp" alt="" style="object-position:50% 0"></div></article>
+    <article class="dc" style="--i:1"><div class="t"><span class="pl">Sudáfrica</span><h3>University of Cape Town</h3><p>Especialización mínimamente invasiva en el Red Cross War Memorial Children's Hospital.</p></div><div class="im"><img loading="lazy" src="assets/quirofano-perfil.webp" alt="" style="object-position:38% 50%"></div></article>
+    <article class="dc" style="--i:2"><div class="t"><span class="pl">Ciudad del Este</span><h3>CirurKids, Sanatorio LeBlanc</h3><p>Todo ese conocimiento, al servicio de las familias paraguayas.</p></div><div class="im"><img loading="lazy" src="assets/consultorio.webp" alt="" style="object-position:50% 30%"></div></article>
+    <article class="dc" style="--i:3"><div class="t"><span class="pl">Brasil</span><h3>Título revalidado</h3><p>Su formación médica también está reconocida en Brasil.</p></div><div class="im"><img loading="lazy" src="assets/q-cirukids.webp" alt="" style="object-position:42% 50%"></div></article>
   </div>
 </section>
 
-<section class="about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div>
-        <span class="eyebrow rv">Sobre el doctor</span>
-        <h2 class="split" data-split>El camino más corto hasta la cura.</h2>
-      </div>
-      <div class="txt">
-        <p class="rv">El Dr. Freddy Velazquez es cirujano pediátrico en Ciudad del Este, dedicado por completo a operar a quienes todavía no saben explicar dónde les duele. Su forma de trabajar se basa en algo fácil de decir y difícil de hacer: cuanto más chica la incisión, menos trauma, y más rápido es el regreso a casa.</p>
-        <p class="rv rv-d1">Esa búsqueda lo convirtió en uno de los pocos profesionales habilitados en Paraguay para hacer determinados procedimientos mínimamente invasivos en recién nacidos y bebés, una franja de edad donde el margen de error es mínimo y la técnica tiene que ser exacta.</p>
-        <blockquote class="rv rv-d2">En cirugía pediátrica, la delicadeza no es un detalle: es la técnica.</blockquote>
-      </div>
-    </div>
-    <div class="facts">
-      <div class="fact rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.2-9.3-9.6C1.3 8.1 3 4.5 6.6 4.1c2-.2 3.6.9 4.4 2.4.8-1.5 2.4-2.6 4.4-2.4C19 4.5 20.7 8.1 19.3 11.4 17 15.8 12 21 12 21Z"/></svg></div><b>Neonatos</b><span>Procedimientos mínimamente invasivos en recién nacidos y bebés</span></div>
-      <div class="fact rv rv-d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><b>Cape Town</b><span>Posgrado en la University of Cape Town, Sudáfrica</span></div>
-      <div class="fact rv rv-d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg></div><b>Brasil</b><span>Médico revalidado en Brasil</span></div>
-      <div class="fact rv rv-d3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><b data-count="5" data-suffix="x">5x</b><span>Ironman 70.3 Finisher</span></div>
-    </div>
-  </div>
-</section>
+<section class="loupe"><div class="lc" id="lc"><img class="bl" loading="lazy" src="assets/lupa-rostro.webp" alt=""><img class="sh" loading="lazy" src="assets/lupa-rostro.webp" alt="Dr. Freddy con sus lupas quirúrgicas a medida"><div class="rg"></div>
+  <div class="tx"><span class="tag">[LUPAS A MEDIDA]</span><h2>Ver mejor para operar mejor</h2><p>Opera con lupas hechas a medida, con su nombre grabado. En pacientes tan chiquitos, la diferencia está en lo que se alcanza a ver.</p></div></div></section>
 
-<!-- ESPECIALIDAD -->
-<section class="esp" id="especialidad">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="eyebrow rv">Especialidad</span>
-        <h2 class="split" data-split>Cirugía mínimamente invasiva en bebés.</h2>
-      </div>
-      <div class="r rv rv-d1">
-        <p>Cámara y microinstrumentos en lugar del bisturí tradicional, pensados para un cuerpo que todavía está en formación.</p>
-        <a class="btn btn-line" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener">Consultar un caso <span class="ar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      </div>
-    </div>
-    <div class="acc rv" id="acc">
-      <article class="ac on"><img src="assets/cirugia.webp" alt="Cirugía pediátrica mínimamente invasiva" loading="lazy"><span class="n">01</span><div class="ct"><h3>Cirugía mínimamente invasiva</h3><p>Video y microinstrumentos en lugar del bisturí tradicional. Incisiones milimétricas, con menos dolor, menos cicatriz y una recuperación más rápida.</p></div></article>
-      <article class="ac"><img src="assets/quirofano-perfil.webp" alt="Procedimientos en recién nacidos" loading="lazy"><span class="n">02</span><div class="ct"><h3>Poco comunes en Paraguay</h3><p>Determinadas técnicas mínimamente invasivas en recién nacidos y bebés las hace muy poca gente en el país. El Dr. Freddy es uno de ellos.</p></div></article>
-      <article class="ac"><img src="assets/lupa-estuche.webp" alt="Lupas quirúrgicas a medida" loading="lazy"><span class="n">03</span><div class="ct"><h3>Visión ampliada</h3><p>Lupas quirúrgicas hechas a medida, con su nombre grabado, para ver cada detalle en pacientes muy chiquitos.</p></div></article>
-      <article class="ac"><img src="assets/q-sala.webp" alt="CirurKids, Sanatorio LeBlanc" loading="lazy"><span class="n">04</span><div class="ct"><h3>CirurKids · LeBlanc</h3><p>Una estructura pensada para el paciente pediátrico de principio a fin, desde la primera consulta hasta el control post operatorio.</p></div></article>
-    </div>
-  </div>
-</section>
+<section class="iron" id="ironman"><div class="ic"><div class="big" aria-hidden="true">70.3</div>
+  <img class="man" loading="lazy" src="assets/tri-corte.webp" alt="Dr. Freddy en competencia de triatlón">
+  <div class="tx"><span class="tag">[IRONMAN]</span><h2>La misma disciplina, fuera del quirófano</h2><p>Resistencia, ritmo y calma bajo esfuerzo. Lo que pide el triatlón es lo que pide una cirugía larga.</p></div>
+  <div class="km"><div><b><span data-n="1.9">1.9</span><em>km</em></b><small>Natación</small></div><div><b><span data-n="90">90</span><em>km</em></b><small>Ciclismo</small></div><div><b><span data-n="21.1">21.1</span><em>km</em></b><small>Carrera</small></div></div>
+  <div class="gl fin"><b>5x Finisher</b>Ironman 70.3</div></div></section>
 
-<!-- TRAYECTORIA -->
-<section class="tray" id="trayectoria">
-  <div class="wrap tray-grid">
-    <div class="side">
-      <span class="eyebrow rv">Trayectoria</span>
-      <h2 class="split" data-split>Una formación que cruzó fronteras.</h2>
-      <p class="rv">Del consultorio al quirófano, con un solo foco: el paciente pediátrico.</p>
-      <a class="btn btn-blue rv" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener">Agendar consulta <span class="ar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    </div>
-    <div class="tl" id="tl">
-      <span class="fill" id="tlFill"></span>
-      <div class="ti rv"><span class="yr">I · Paraguay</span><h3>Formación en Cirugía Pediátrica</h3><p>El comienzo de una carrera armada con un solo foco: el paciente pediátrico, desde la consulta hasta el quirófano.</p></div>
-      <div class="ti rv"><span class="yr">II · Sudáfrica</span><h3>Especialización en Ciudad del Cabo</h3><p>Parte de su especialización en cirugía pediátrica mínimamente invasiva la hizo en el Red Cross War Memorial Children's Hospital, de la University of Cape Town, una de las referencias mundiales en cirugía pediátrica.</p><span class="pill">University of Cape Town</span></div>
-      <div class="ti rv"><span class="yr">III · Ciudad del Este</span><h3>CirurKids, Sanatorio LeBlanc</h3><p>Hoy, todo ese conocimiento está al servicio de las familias paraguayas, trayendo a Ciudad del Este una cirugía pediátrica que, en muchos casos, antes solo se conseguía fuera del país.</p><span class="pill">Sanatorio LeBlanc</span></div>
-      <div class="ti rv"><span class="yr">IV · Brasil</span><h3>Título revalidado en Brasil</h3><p>Su formación médica también está reconocida en Brasil, un respaldo más de la seriedad con la que encara cada caso.</p><span class="pill">Revalida</span></div>
-    </div>
-  </div>
-</section>
+<section class="sec" id="preguntas"><div class="fh"><span class="tag">[PREGUNTAS]</span><h2>Lo que las familias preguntan antes</h2></div>
+  <div class="fq"><div class="l q"><figure><img loading="lazy" src="assets/quirofano-perfil.webp" alt=""></figure><h3>¿Tenés otra<br>pregunta?</h3><a class="btn" data-wa href="#"><span>Escribinos</span><i><svg><use href="#ar"/></svg></i></a></div>
+  <div class="r">
+    <div class="fi o"><button aria-expanded="true">¿Qué es la cirugía mínimamente invasiva?<i></i></button><div class="a"><p>Es una técnica que usa cámara y microinstrumentos en lugar de cortes grandes. Se opera a través de incisiones milimétricas, lo que significa menos dolor, menos cicatriz y una recuperación más rápida.</p></div></div>
+    <div class="fi"><button aria-expanded="false">¿A partir de qué edad atiende?<i></i></button><div class="a"><p>Desde recién nacidos y bebés hasta niños y adolescentes.</p></div></div>
+    <div class="fi"><button aria-expanded="false">¿Cómo programo una consulta?<i></i></button><div class="a"><p>Lo más rápido es escribir por WhatsApp. Ahí te guiamos sobre los documentos y estudios que conviene traer a la primera consulta en CirurKids, dentro del Sanatorio LeBlanc.</p></div></div>
+    <div class="fi"><button aria-expanded="false">¿Atiende casos de urgencia?<i></i></button><div class="a"><p>Sí. Ante una urgencia quirúrgica pediátrica, el contacto más directo también es el WhatsApp: de ahí se define el paso a seguir según el caso.</p></div></div>
+    <div class="fi"><button aria-expanded="false">¿Trabaja con seguros médicos?<i></i></button><div class="a"><p>Depende del seguro y del procedimiento. Consultalo al momento de agendar y te confirmamos la cobertura antes de la consulta.</p></div></div>
+  </div></div></section>
 
-<!-- LUPAS -->
-<section class="lupa">
-  <div class="lupa-in" id="lupaIn">
-    <div class="lupa-img"><img id="lupaImg" src="assets/lupa-rostro.webp" alt="Dr. Freddy con sus lupas quirúrgicas" loading="lazy"></div>
-    <span class="lens" id="lens"></span>
-    <div class="lupa-txt">
-      <span class="eyebrow rv">Equipamiento</span>
-      <h2 class="split" data-split>Ver mejor para operar mejor.</h2>
-      <p class="rv">El Dr. Freddy opera con lupas quirúrgicas hechas a medida, con su nombre grabado. Es un equipo que pocos cirujanos tienen y que le da una visión ampliada y precisa en cada detalle de la cirugía.</p>
-      <p class="em rv">En pacientes tan chiquitos, la diferencia está en lo que se alcanza a ver.</p>
-      <div class="mini rv">
-        <div><b>01</b><span>Lupas quirúrgicas personalizadas</span></div>
-        <div><b>02</b><span>Visión ampliada en cada detalle</span></div>
-        <div><b>03</b><span>Pensado para recién nacidos y bebés</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="orb" id="contacto"><div class="ow"><img class="gh" src="assets/fv3d.webp" alt=""><div class="or o1" id="o1"></div><div class="or o2" id="o2"></div><div class="oc"><h2>El cuidado de tu hijo empieza acá</h2><a class="btn" data-wa href="#"><span>Agendar consulta</span><i><svg><use href="#ar"/></svg></i></a></div></div></section>
 
-<!-- QUIRÓFANO -->
-<section class="qx">
-  <div class="wrap sec-head">
-    <div><span class="eyebrow rv">Quirófano</span><h2 class="split" data-split>El detalle, a escala milimétrica.</h2></div>
-    <div class="r rv"><p>Un día de trabajo en CirurKids: cámara, monitor y un equipo enfocado en cada movimiento.</p></div>
-  </div>
-  <div class="strip" id="strip">
-    <figure><img src="assets/q-mano.webp" alt="Instrumental quirúrgico" loading="lazy"><figcaption>Microinstrumentos</figcaption></figure>
-    <figure><img src="assets/q-cirukids.webp" alt="Dr. Freddy en el quirófano" loading="lazy"><figcaption>CirurKids</figcaption></figure>
-    <figure><img src="assets/q-sala.webp" alt="Sala de cirugía" loading="lazy"><figcaption>Equipo</figcaption></figure>
-    <figure><img src="assets/q-monitor.webp" alt="Cirugía por video" loading="lazy"><figcaption>Cirugía por video</figcaption></figure>
-    <figure><img src="assets/quirofano-perfil.webp" alt="Dr. Freddy operando" loading="lazy"><figcaption>Precisión</figcaption></figure>
-  </div>
-</section>
+<footer class="ft"><div class="fc"><div class="up"><h2>Cirugía pediátrica con<br>precisión y calma</h2><div><p>Contanos el caso por WhatsApp y coordinamos la consulta.</p><a class="solid" data-wa href="#">+595 992 792724 <i><svg><use href="#wa"/></svg></i></a></div></div>
+  <div class="fw" id="fw" aria-hidden="true"><img src="assets/fv3d.webp" alt=""></div>
+  <div class="fg"><div style="max-width:300px">Dr. Freddy Velazquez, cirujano pediátrico. Cirugía mínimamente invasiva en recién nacidos, bebés y niños.</div><div><h4>Navegación</h4><a href="#doctor">El doctor</a><a href="#especialidad">Especialidad</a><a href="#trayectoria">Trayectoria</a></div><div><h4>Más</h4><a href="#ironman">Ironman</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></div><div><h4>Consultorio</h4>CirurKids · Sanatorio LeBlanc<br>Ciudad del Este, Paraguay</div></div>
+  <div class="cp"><span>© 2026 Dr. Freddy Velazquez</span><span>Sitio desarrollado por <a href="https://www.instagram.com/tapegrowth" target="_blank" rel="noopener">@tapegrowth</a></span></div></div></footer>
 
-<!-- IRONMAN -->
-<section class="iron" id="ironman">
-  <div class="iron-in">
-    <div class="iron-grid">
-      <div>
-        <span class="eyebrow rv">Más allá de la medicina</span>
-        <h2 class="split" data-split>La misma disciplina, fuera del quirófano.</h2>
-        <p class="rv">Una cirugía larga exige tener el cuerpo y la cabeza en el lugar correcto durante horas seguidas. Es lo mismo que pide el triatlón. Fuera de CirurKids, el Dr. Freddy entrena y compite como triatleta, y trata la resistencia, el ritmo y la calma bajo esfuerzo como una extensión de la misma disciplina que lleva al quirófano.</p>
-        <div class="badge rv">5X IRONMAN 70.3 · FINISHER</div>
-        <div class="legs rv">
-          <div class="leg"><b data-count="1.9" data-dec="1">1.9<small>km</small></b><span>Natación</span></div>
-          <div class="leg"><b data-count="90">90<small>km</small></b><span>Ciclismo</span></div>
-          <div class="leg"><b data-count="21.1" data-dec="1">21.1<small>km</small></b><span>Carrera</span></div>
-        </div>
-      </div>
-      <div class="iron-ph">
-        <figure class="rv"><img src="assets/natacion.webp" alt="Dr. Freddy en la etapa de natación" loading="lazy" data-par="-0.06"><figcaption>Natación</figcaption></figure>
-        <figure class="rv rv-d2"><img src="assets/ciclismo.webp" alt="Dr. Freddy en la etapa de ciclismo" loading="lazy" data-par="0.06"><figcaption>Ciclismo</figcaption></figure>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq" id="faq">
-  <div class="wrap faq-grid">
-    <div class="faq-card rv">
-      <img src="assets/retrato.webp" alt="Dr. Freddy Velazquez" loading="lazy">
-      <div class="c">
-        <h3>¿Tenés otra pregunta?</h3>
-        <p>Escribinos por WhatsApp. Respondemos nosotros mismos.</p>
-        <a class="btn btn-blue" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Tengo%20una%20consulta." target="_blank" rel="noopener">Escribir ahora <span class="ar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      </div>
-    </div>
-    <div>
-      <span class="eyebrow rv">Preguntas frecuentes</span>
-      <h2 class="split" data-split>Lo que las familias preguntan antes.</h2>
-      <div class="qa open rv"><button>¿Qué es la cirugía mínimamente invasiva?<span class="pl"></span></button><div class="a"><div><p>Es una técnica que usa cámara y microinstrumentos en lugar de cortes grandes. En vez de abrir, se opera a través de incisiones milimétricas, lo que significa menos dolor, menos cicatriz y una recuperación bastante más rápida para el bebé o niño.</p></div></div></div>
-      <div class="qa rv"><button>¿A partir de qué edad atiende?<span class="pl"></span></button><div class="a"><div><p>El Dr. Freddy atiende desde recién nacidos y bebés hasta niños y adolescentes. Es justamente en los pacientes más chiquitos, donde el margen de error es menor, que su formación mínimamente invasiva hace más diferencia.</p></div></div></div>
-      <div class="qa rv"><button>¿Cómo programo una consulta?<span class="pl"></span></button><div class="a"><div><p>Lo más rápido es escribir por WhatsApp. Ahí te vamos guiando sobre los documentos y estudios que conviene traer a la primera consulta en CirurKids, dentro del Sanatorio LeBlanc.</p></div></div></div>
-      <div class="qa rv"><button>¿Atiende casos de urgencia?<span class="pl"></span></button><div class="a"><div><p>Sí. Ante una urgencia quirúrgica pediátrica, el contacto más directo también es el WhatsApp: de ahí se define el paso a seguir según el caso.</p></div></div></div>
-      <div class="qa rv"><button>¿Trabaja con seguros médicos?<span class="pl"></span></button><div class="a"><div><p>Depende del seguro y del procedimiento. Lo mejor es consultarlo directamente al momento de agendar, así te confirmamos la cobertura con tu plan antes de la consulta.</p></div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ORBIT CTA -->
-<section class="orbit" id="contacto">
-  <div class="ring r2"><div class="spin" id="o2"></div></div>
-  <div class="ring r1"><div class="spin" id="o1"></div></div>
-  <div class="c">
-    <span class="eyebrow rv">Contacto</span>
-    <h2 class="split" data-split>Hablemos sobre el cuidado de tu hijo.</h2>
-    <p class="rv">Atención en Ciudad del Este, en CirurKids, dentro del Sanatorio LeBlanc.</p>
-    <a class="btn btn-blue rv" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener">Hablar por WhatsApp <span class="ar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="ft">
-    <div class="ft-top">
-      <h3>Cirugía pediátrica con precisión y calma.</h3>
-      <div class="col"><span>Contacto</span><a href="https://wa.me/595992792724" target="_blank" rel="noopener">+595 992 792724</a><p>CirurKids · Sanatorio LeBlanc</p><p>Ciudad del Este, Paraguay</p></div>
-      <div class="col"><span>Navegación</span><a href="#sobre">Sobre</a><a href="#especialidad">Especialidad</a><a href="#trayectoria">Trayectoria</a><a href="#faq">Preguntas</a></div>
-      <div class="col"><span>Formación</span><p>Cirugía Pediátrica</p><p>University of Cape Town</p><p>Revalidado en Brasil</p></div>
-    </div>
-    <div class="ft-big" id="ftBig">VELAZQUEZ</div>
-    <div class="ft-bot">
-      <img src="assets/logo.png" alt="FV">
-      <span>© <span id="yr"></span> Dr. Freddy Velazquez · Cirujano Pediátrico</span>
-      <span>Sitio desarrollado por <a href="https://www.instagram.com/tapegrowth" target="_blank" rel="noopener">@tapegrowth</a></span>
-    </div>
-  </div>
-</footer>
-
-<a class="wa" id="wa" href="https://wa.me/595992792724?text=Hola%2C%20Dr.%20Freddy.%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
-
+<script src="assets/gsap.min.js"></script><script src="assets/ScrollTrigger.min.js"></script><script src="assets/lenis.min.js"></script>
 <script>
-(()=>{
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
-const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const mobile=()=>innerWidth<=720;
-$('#yr').textContent=new Date().getFullYear();
-addEventListener('load',()=>document.documentElement.classList.add('loaded'));
-setTimeout(()=>document.documentElement.classList.add('loaded'),1200);
-
-// split headings into words
-$$('[data-split]').forEach(h=>{
-  h.innerHTML=h.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w"><span style="transition-delay:${i*45}ms">${w}</span></span>`).join(' ');
-});
-
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
-$$('.rv,[data-split]').forEach(el=>io.observe(el));
-
-// counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const el=e.target,to=parseFloat(el.dataset.count),dec=+el.dataset.dec||0,suf=el.dataset.suffix||'';
-  const small=el.querySelector('small');const tail=small?small.outerHTML:suf;
-  const t0=performance.now(),d=1600;
-  const tick=t=>{const k=Math.min(1,(t-t0)/d),v=to*(1-Math.pow(1-k,4));el.innerHTML=v.toFixed(dec)+tail;if(k<1)requestAnimationFrame(tick)};
-  RM?el.innerHTML=to.toFixed(dec)+tail:requestAnimationFrame(tick);
-}),{threshold:.6});
-$$('[data-count]').forEach(el=>cio.observe(el));
-
-// header + wa
-const hd=$('#hd'),wa=$('#wa');
-// menu
-$('#burger').onclick=()=>document.body.classList.toggle('menu-open');
-$$('#mmenu a').forEach(a=>a.onclick=()=>document.body.classList.remove('menu-open'));
-
-// accordion cards
-const acs=$$('#acc .ac');let accT;
-const setAc=i=>acs.forEach((a,j)=>a.classList.toggle('on',i===j));
-acs.forEach((a,i)=>{a.addEventListener('mouseenter',()=>{if(!mobile()){setAc(i);clearInterval(accT)}});a.addEventListener('click',()=>{setAc(i);clearInterval(accT)})});
-let acI=0;const accObs=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!accT&&!RM){accT=setInterval(()=>{acI=(acI+1)%acs.length;setAc(acI)},4200)}},{threshold:.4});accObs.observe($('#acc'));
-
-// faq
-$$('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('open');$$('.qa').forEach(x=>x.classList.remove('open'));if(!o)q.classList.add('open')});
-
-// orbit avatars
-const pics=['retrato','natacion','q-cirukids','lupa-rostro','ciclismo','consultorio','q-mano','hero'];
-const place=(el,list,rad,size)=>list.forEach((p,i)=>{const a=i/list.length*Math.PI*2,d=document.createElement('div');d.className='av';d.style.setProperty('--s',size+'px');d.style.transform=`translate(${Math.cos(a)*rad}px,${Math.sin(a)*rad}px)`;d.innerHTML=`<img src="assets/${p}.webp" alt="" loading="lazy">`;el.appendChild(d)});
-const buildOrbit=()=>{const o1=$('#o1'),o2=$('#o2');o1.innerHTML=o2.innerHTML='';const r1=o1.parentElement.offsetWidth/2,r2=o2.parentElement.offsetWidth/2;place(o1,pics.slice(0,4),r1,mobile()?54:72);place(o2,pics.slice(4),r2,mobile()?48:62)};
-buildOrbit();addEventListener('resize',buildOrbit);
-
-// hero parallax (mouse)
-const heroIn=$('#heroIn'),cards=$$('#hud .glass'),bg=$('#heroBg');
-if(!RM){heroIn.addEventListener('pointermove',e=>{const r=heroIn.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;cards.forEach(c=>{const d=+c.dataset.depth;c.style.transform=`translate(${-x*d}px,${-y*d}px)`});bg.style.translate=`${x*-14}px ${y*-10}px`});}
-
-// lens follows cursor
-const lupaIn=$('#lupaIn'),lens=$('#lens');
-lupaIn.addEventListener('pointermove',e=>{const r=lupaIn.getBoundingClientRect();lens.style.left=(e.clientX-r.left)+'px';lens.style.top=(e.clientY-r.top)+'px'});
-
-// scroll-driven
-const stage=$('.stage'),wm=$('#wm'),core=$('#core'),fls=$$('.fl'),tl=$('#tl'),fill=$('#tlFill'),tis=$$('.ti'),strip=$('#strip'),lupaImg=$('#lupaImg'),pars=$$('[data-par]'),ftBig=$('#ftBig');
-const clamp=v=>Math.max(0,Math.min(1,v)),ease=k=>1-Math.pow(1-k,3);
-let ticking=false;
-const onScroll=()=>{
-  ticking=false;const y=scrollY,vh=innerHeight;
-  hd.classList.toggle('solid',y>vh*.75);
-  wa.classList.toggle('show',y>vh*.9);
-  if(RM)return;
-  // stage
-  if(!mobile()){
-    const r=stage.getBoundingClientRect(),p=clamp(-r.top/(r.height-vh));
-    const k=ease(clamp(p/.7));
-    wm.style.transform=`translate(-50%,-50%) scale(${.82+k*.26})`;wm.style.opacity=.5+k*.5;
-    core.style.transform=`scale(${.88+k*.12}) translateY(${(1-k)*40}px)`;
-    fls.forEach((f,i)=>{const dx=+f.dataset.x,dy=+f.dataset.y;const s=1-k;f.style.transform=`translate(${-dx*s*190}px,${-dy*s*150}px) scale(${.72+k*.28}) rotate(${dx*dy*s*-8}deg)`;f.style.opacity=.25+k*.75});
-  }
-  // timeline
-  const tr=tl.getBoundingClientRect(),tp=clamp((vh*.6-tr.top)/tr.height);
-  fill.style.height=(tp*(tr.height-16))+'px';
-  tis.forEach(t=>{const b=t.getBoundingClientRect();t.classList.toggle('on',b.top<vh*.6)});
-  // strip
-  const sr=strip.getBoundingClientRect();
-  if(sr.top<vh&&sr.bottom>0){const sp=clamp((vh-sr.top)/(vh+sr.height));const max=strip.scrollWidth-innerWidth+40;strip.style.transform=`translateX(${-sp*Math.max(0,max)}px)`}
-  // lupa parallax
-  const lr=lupaImg.parentElement.getBoundingClientRect();if(lr.top<vh&&lr.bottom>0){lupaImg.style.transform=`translateY(${((lr.top+lr.height/2)-vh/2)*-.08}px)`}
-  pars.forEach(im=>{const b=im.getBoundingClientRect();if(b.top<vh&&b.bottom>0)im.style.transform=`scale(1.15) translateY(${(b.top+b.height/2-vh/2)*+im.dataset.par}px)`});
-  // footer word
-  const fr=ftBig.getBoundingClientRect();if(fr.top<vh){const fp=clamp((vh-fr.top)/(vh*.6));ftBig.style.transform=`translateY(${(1-ease(fp))*60}px)`;ftBig.style.letterSpacing=`${-0.065+(1-fp)*.04}em`}
-};
-addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-addEventListener('resize',onScroll);onScroll();
-})();
+$$('[data-wa]').forEach(a=>{a.href='https://wa.me/595992792724?text='+encodeURIComponent('Hola, Dr. Freddy. Quisiera agendar una consulta.');a.target='_blank';a.rel='noopener'});
+$('#ruler').innerHTML=Array.from({length:34},(_,i)=>`<i class="${i<7?'on':''}"></i>`).join('');
+$('#ga').innerHTML=Array.from({length:21},(_,i)=>`<path d="M8 60h13" transform="rotate(${i*9} 60 60)" stroke="#fff" stroke-width="2.600" stroke-linecap="round" opacity=".95"/>`).join('');
+$$('#fw').forEach(f=>[...'VELAZQUEZ'].forEach(l=>{const s=document.createElement('span');s.textContent=l;f.insertBefore(s,f.lastElementChild)}));
+const orb=(id,l,off)=>$(id).innerHTML=l.map(([f,p],i)=>{const a=(off+i*360/l.length)*Math.PI/180;return `<span style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"><img src="assets/${f}.webp" alt="" style="object-position:${p}"></span>`}).join('');
+orb('#o1',[['dr-corte','50% 0'],['q-cirukids','35% 50%'],['ciclismo','60% 30%'],['consultorio','50% 32%']],-90);
+orb('#o2',[['quirofano-perfil','35% 50%'],['lupa-rostro','50% 50%'],['natacion','50% 0'],['cirugia','50% 40%']],-45);
+$$('.fi button').forEach(b=>b.onclick=()=>{const f=b.parentNode,o=f.classList.contains('o');$$('.fi').forEach(x=>{x.classList.remove('o');$('button',x).setAttribute('aria-expanded',false)});if(!o){f.classList.add('o');b.setAttribute('aria-expanded',true)}});
+/* carrusel */
+const tr=$('#tr');let hold=0;
+const step=d=>{const w=$('.sv').offsetWidth+14,m=tr.scrollWidth-tr.clientWidth;let x=tr.scrollLeft+d*w;if(d>0&&tr.scrollLeft>=m-8)x=0;if(d<0&&tr.scrollLeft<8)x=m;tr.scrollTo({left:x,behavior:'smooth'})};
+$('.arr .n').onclick=()=>{hold=1;step(1)};$('.arr .p').onclick=()=>{hold=1;step(-1)};
+['pointerdown','touchstart','wheel'].forEach(e=>tr.addEventListener(e,()=>hold=1,{passive:true}));
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,mob=matchMedia('(max-width:820px)').matches;
+let ly=0;addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-ly)<6)return;$('#bar').classList.toggle('s',y>innerHeight*.75&&y<ly);ly=y},{passive:true});
+if(window.gsap&&!calm){
+ gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+ if(!mob&&window.Lenis){const l=new Lenis({anchors:true});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1e3));gsap.ticker.lagSmoothing(0)}
+ else document.documentElement.style.scrollBehavior='smooth';
+ let vis=0;new IntersectionObserver(e=>vis=e[0].isIntersecting,{threshold:.5}).observe(tr);setInterval(()=>{if(vis&&!hold&&!document.hidden)step(1)},2800);
+ const cnt=(el,d=1.6,dl=0)=>{const v=+el.dataset.n,o={v:0},f=v%1?1:0;gsap.to(o,{v,duration:d,delay:dl,ease:'power3.out',onStart:()=>el.textContent=0,onUpdate:()=>el.textContent=o.v.toFixed(f)})};
+ /* hero */
+ const t=gsap.timeline({defaults:{ease:'power4.out'}});
+ t.from('.hbg',{scale:1.55,duration:2.4,transformOrigin:'62% 50%',ease:'power3.inOut'},0)
+  .from('nav>*',{y:-26,autoAlpha:0,duration:1,stagger:.08},1)
+  .from('h1 .ln>span',{yPercent:115,duration:1.2,stagger:.1},1.1)
+  .from('.pill',{width:0,duration:1.1},1.6)
+  .from('.hcopy p,.hcopy .solid',{y:22,autoAlpha:0,duration:1,stagger:.1},1.5)
+  .from('.hud .gl',{y:70,scale:.9,autoAlpha:0,duration:1.2,stagger:.13},1.5)
+  .from('#ruler i',{scaleY:0,transformOrigin:'50% 100%',duration:.5,stagger:.022},1.9)
+  .from('#ga path',{opacity:.12,duration:.3,stagger:.045},1.9)
+  .from('#chat .msg',{y:14,autoAlpha:0,scale:.94,duration:.6,stagger:.6},2.1);
+ cnt($('.g2 [data-n]'),1.2,1.9);
+ gsap.to('.hcard',{scale:.93,yPercent:4,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('.hbg img',{yPercent:9,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ /* disco */
+ const wd=$('.word');wd.innerHTML=[...wd.textContent].map(c=>`<span>${c}</span>`).join('');
+ const s=gsap.timeline({defaults:{ease:'power2.out'},scrollTrigger:{trigger:'.stage',start:'top 55%',end:'bottom bottom',scrub:.7}});
+ s.from('.disc .c',{scale:.04,duration:1.1},0).from('.ring',{scale:.3,autoAlpha:0,duration:1.2},.1)
+  .from('.clip img',{yPercent:75,autoAlpha:0,duration:1.1},.35)
+  .from('.word span',{yPercent:60,autoAlpha:0,duration:.6,stagger:.05},.6)
+  .from('.fl',{x:i=>(i%2?1:-1)*innerWidth*.5,y:i=>(i<2?-1:1)*160,rotation:i=>(i%2?26:-26),duration:1.2,stagger:.08},.55)
+  .from('.st',{autoAlpha:0,filter:'blur(8px)',y:14,duration:.6,stagger:.12},1.15)
+  .from('.disc .btn',{autoAlpha:0,scale:.6,duration:.5},1.5)
+  .to('.f1',{rotation:-7,y:-14,duration:1.2,ease:'none'},1.9).to('.f2',{rotation:5,y:16,duration:1.2,ease:'none'},1.9).to('.f3',{rotation:6,y:-18,duration:1.2,ease:'none'},1.9).to('.f4',{rotation:-5,y:10,duration:1.2,ease:'none'},1.9);
+ /* frase */
+ const p=$('.say p');p.innerHTML=p.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+ gsap.from('.say .w',{color:'#CBD4E1',stagger:.1,ease:'none',scrollTrigger:{trigger:p,start:'top 82%',end:'bottom 50%',scrub:true}});
+ /* entradas */
+ $$('.sec h2,.head .side,.sl>*,.lc .tx>*,.ic .tx>*,.fq figure,.q h3,.fi,.fc h2,.fc .up>div,.fg>div').forEach(e=>gsap.from(e,{y:38,autoAlpha:0,duration:1.1,ease:'power4.out',scrollTrigger:{trigger:e,start:'top 90%'}}));
+ gsap.from('.sv',{x:220,autoAlpha:0,duration:1.4,stagger:.1,ease:'power4.out',scrollTrigger:{trigger:tr,start:'top 82%'}});
+ if(!mob)gsap.from('.dc',{y:90,autoAlpha:0,duration:1.2,stagger:.1,ease:'power4.out',scrollTrigger:{trigger:'.docs',start:'top 82%'}});
+ /* lupa */
+ const lc=$('#lc');
+ gsap.fromTo(lc,{'--x':mob?'20%':'36%','--y':mob?'14%':'26%','--rad':mob?'15vw':'9vmin'},{'--x':mob?'52%':'64%','--y':mob?'31%':'48%','--rad':mob?'39vw':'36vmin',ease:'none',scrollTrigger:{trigger:lc,start:'top 75%',end:'bottom 95%',scrub:.6}});
+ if(!mob)lc.addEventListener('pointermove',e=>{const r=lc.getBoundingClientRect();gsap.to(lc,{'--x':(e.clientX-r.left)/r.width*100+'%','--y':(e.clientY-r.top)/r.height*100+'%',duration:.7,overwrite:'auto'})});
+ /* ironman */
+ gsap.from('.ic .big',{scale:.6,ease:'none',scrollTrigger:{trigger:'.ic',start:'top 90%',end:'bottom bottom',scrub:.6}});
+ gsap.from('.ic .man',{y:140,ease:'none',scrollTrigger:{trigger:'.ic',start:'top 90%',end:'bottom bottom',scrub:.6}});
+ $$('.km [data-n]').forEach((e,i)=>ScrollTrigger.create({trigger:e,start:'top 92%',once:true,onEnter:()=>cnt(e,1.8,i*.12)}));
+ /* órbita + pie */
+ gsap.from('.ow',{scale:.55,rotation:-50,autoAlpha:0,ease:'power2.out',scrollTrigger:{trigger:'.orb',start:'top 85%',end:'center 55%',scrub:.6}});
+ const fw=$('#fw'),fo=$('img',fw);
+ gsap.timeline({scrollTrigger:{trigger:fw,start:'top 88%',toggleActions:'play none none none'}})
+  .from('#fw span',{autoAlpha:0,yPercent:30,duration:.5,stagger:.13,ease:'power3.out'},.15)
+  .fromTo(fo,{x:0,rotationY:0},{x:()=>fw.offsetWidth-fo.offsetWidth-fw.offsetWidth*.004,rotationY:720,duration:2,ease:'power2.inOut'},0);
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
 </script>
-</body>
-</html>
+</body></html>
